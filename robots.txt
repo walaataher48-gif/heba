@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://heba-dnu.pages.dev/sitemap.xml
